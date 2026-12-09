@@ -1,4 +1,5 @@
 name: build-auto
+
 on:
   push:
     paths:
